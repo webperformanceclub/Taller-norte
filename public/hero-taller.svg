@@ -1,0 +1,92 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Escena de taller mecanico profesional</title>
+  <desc id="desc">Interior de taller con coche rojo, elevador, herramientas y luces de trabajo.</desc>
+  <defs>
+    <linearGradient id="wall" x1="700" y1="40" x2="700" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9FAFB"/>
+      <stop offset="1" stop-color="#E5E7EB"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="700" y1="620" x2="700" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CBD5E1"/>
+      <stop offset="1" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="carPaint" x1="450" y1="350" x2="920" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EF4444"/>
+      <stop offset="1" stop-color="#B91C1C"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="625" y1="365" x2="830" y2="445" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DFF4FF"/>
+      <stop offset="1" stop-color="#93C5FD"/>
+    </linearGradient>
+    <filter id="shadow" x="250" y="250" width="900" height="460" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="soft" x="0" y="0" width="1400" height="900" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+
+  <rect x="20" y="20" width="1360" height="860" rx="36" fill="url(#wall)"/>
+  <rect x="20" y="620" width="1360" height="260" rx="0" fill="url(#floor)"/>
+
+  <g opacity="0.35" filter="url(#soft)">
+    <rect x="50" y="90" width="1300" height="4" fill="#D1D5DB"/>
+    <rect x="50" y="170" width="1300" height="4" fill="#D1D5DB"/>
+    <rect x="50" y="250" width="1300" height="4" fill="#D1D5DB"/>
+    <rect x="50" y="330" width="1300" height="4" fill="#D1D5DB"/>
+    <rect x="50" y="410" width="1300" height="4" fill="#D1D5DB"/>
+  </g>
+
+  <rect x="140" y="250" width="80" height="390" rx="12" fill="#1F2937"/>
+  <rect x="1180" y="250" width="80" height="390" rx="12" fill="#1F2937"/>
+  <rect x="220" y="250" width="960" height="38" rx="10" fill="#374151"/>
+
+  <rect x="320" y="210" width="220" height="90" rx="14" fill="#111827"/>
+  <rect x="336" y="228" width="188" height="54" rx="8" fill="#F3F4F6"/>
+  <text x="430" y="262" text-anchor="middle" fill="#111827" font-size="20" font-family="Arial, sans-serif" font-weight="700">Servicio Rapido</text>
+
+  <ellipse cx="700" cy="630" rx="360" ry="42" fill="#334155" opacity="0.33"/>
+  <g filter="url(#shadow)" opacity="0.2">
+    <ellipse cx="700" cy="628" rx="320" ry="30" fill="#0F172A"/>
+  </g>
+
+  <path d="M430 470C430 420 470 365 530 350H865C925 367 965 420 965 470V540C965 563 946 582 923 582H472C449 582 430 563 430 540V470Z" fill="url(#carPaint)"/>
+  <path d="M520 370H860C889 380 910 400 920 430H470C482 397 501 379 520 370Z" fill="#991B1B" opacity="0.45"/>
+  <rect x="590" y="388" width="155" height="64" rx="18" fill="url(#glass)"/>
+  <rect x="750" y="388" width="125" height="64" rx="18" fill="#BFDBFE"/>
+
+  <rect x="448" y="505" width="96" height="30" rx="12" fill="#111827"/>
+  <rect x="855" y="505" width="96" height="30" rx="12" fill="#111827"/>
+  <rect x="638" y="550" width="124" height="10" rx="5" fill="#0F172A" opacity="0.55"/>
+
+  <circle cx="540" cy="584" r="52" fill="#111827"/>
+  <circle cx="860" cy="584" r="52" fill="#111827"/>
+  <circle cx="540" cy="584" r="21" fill="#9CA3AF"/>
+  <circle cx="860" cy="584" r="21" fill="#9CA3AF"/>
+  <circle cx="540" cy="584" r="8" fill="#E5E7EB"/>
+  <circle cx="860" cy="584" r="8" fill="#E5E7EB"/>
+
+  <rect x="250" y="360" width="96" height="220" rx="14" fill="#4B5563"/>
+  <rect x="1050" y="360" width="96" height="220" rx="14" fill="#4B5563"/>
+  <rect x="260" y="398" width="76" height="18" rx="8" fill="#E5E7EB"/>
+  <rect x="1060" y="398" width="76" height="18" rx="8" fill="#E5E7EB"/>
+
+  <g transform="translate(1020 170)">
+    <circle cx="0" cy="0" r="44" fill="#F8FAFC" stroke="#9CA3AF" stroke-width="8"/>
+    <circle cx="0" cy="0" r="10" fill="#DC2626"/>
+    <rect x="-4" y="-66" width="8" height="28" fill="#6B7280"/>
+    <rect x="-4" y="38" width="8" height="28" fill="#6B7280"/>
+    <rect x="-66" y="-4" width="28" height="8" fill="#6B7280"/>
+    <rect x="38" y="-4" width="28" height="8" fill="#6B7280"/>
+  </g>
+
+  <g transform="translate(290 175)">
+    <rect x="0" y="0" width="92" height="18" rx="9" fill="#6B7280"/>
+    <rect x="0" y="30" width="92" height="18" rx="9" fill="#9CA3AF"/>
+    <rect x="0" y="60" width="92" height="18" rx="9" fill="#CBD5E1"/>
+  </g>
+
+  <rect x="520" y="688" width="360" height="92" rx="16" fill="#111827" opacity="0.82"/>
+  <text x="700" y="735" text-anchor="middle" fill="#F9FAFB" font-size="34" font-family="Arial, sans-serif" font-weight="700">Taller Motor Norte</text>
+  <text x="700" y="764" text-anchor="middle" fill="#D1D5DB" font-size="20" font-family="Arial, sans-serif">Revision, mantenimiento y averias multimarca</text>
+</svg>
